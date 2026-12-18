@@ -1,0 +1,8 @@
+*.py
+*.js
+*.json
+goods/
+text/
+art/
+clips/
+audio/
